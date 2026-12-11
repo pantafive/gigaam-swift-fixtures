@@ -1,0 +1,33 @@
+{
+  "format_version": 2,
+  "identifier": "vad",
+  "preprocessor": {
+    "type": "FeatureExtractor",
+    "sample_rate": 16000,
+    "features": 64,
+    "win_length": 320,
+    "hop_length": 160,
+    "n_fft": 320,
+    "center": false
+  },
+  "encoder": {
+    "type": "ConformerEncoder",
+    "feat_in": 64,
+    "n_layers": 1,
+    "d_model": 16,
+    "subsampling": "conv1d",
+    "subs_kernel_size": 3,
+    "subsampling_factor": 4,
+    "ff_expansion_factor": 4,
+    "self_attention_model": "rotary",
+    "pos_emb_max_len": 5000,
+    "n_heads": 2,
+    "conv_kernel_size": 15,
+    "conv_norm_type": "layer_norm"
+  },
+  "head": {
+    "feat_in": 16,
+    "num_classes": 1
+  },
+  "window_seconds": 10.0
+}
