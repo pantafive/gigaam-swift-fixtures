@@ -765,9 +765,9 @@
  "long_form": {
   "raw": [
    {
-    "text": "hhhhhhhhhhщщгщггщгщгщщiiiiiiiiiioнхooooooo ш ш ш ш ш бббтбббтбб нз ддoooooooo          нoнннннннн  йъ  ъ ъ ъ ъ   эхoээхээхэ          сскvvикvииcccpщppppp ъъж    l    l",
+    "text": "hhhhhhhhhhщщгщггщгщгщщiiiiiiiiiioнхooooooo ш ш ш ш ш ббббтбббтбддддддддддoххoххгххгoooooooooo          нoнннннннн  йъ  ъ ъ ъ ъ   эхoээхээхэ          сскvvикvииcccpщppppp ъъж    l   l ",
     "start": 0.4,
-    "end": 5.52,
+    "end": 5.72,
     "words": [
      {
       "text": "hhhhhhhhhhщщгщггщгщгщщiiiiiiiiiioнхooooooo",
@@ -800,18 +800,8 @@
       "end": 1.12
      },
      {
-      "text": "бббтбббтбб",
+      "text": "ббббтбббтбддддддддддoххoххгххгoooooooooo",
       "start": 2.92,
-      "end": 2.96
-     },
-     {
-      "text": "нз",
-      "start": 3.0,
-      "end": 3.04
-     },
-     {
-      "text": "ддoooooooo",
-      "start": 3.28,
       "end": 3.32
      },
      {
@@ -872,9 +862,9 @@
     ]
    },
    {
-    "text": "'gg        д ccлллbbкbbюшзccыыыыыыыыhhhhhhhhhhhhhhhhhhhhoooжииииииииииc'дcдcдcдc'     дbк cc''''''''   кктттgттgттgчююtюttюttюgggggggggg",
+    "text": "'gg        д ccлллbbbкbшpccыыыыыыыhhhhhhhhhhhhhhhhhhhhoooжииииииииииc'дcдcдcдc'     cк  cкc'''''''''   кииииииcк ттgттgттgтчююtюttюttюggggggggggаааpcp'''''''oъgogogog",
     "start": 5.72,
-    "end": 9.8,
+    "end": 10.0,
     "words": [
      {
       "text": "'gg",
@@ -887,34 +877,39 @@
       "end": 6.52
      },
      {
-      "text": "ccлллbbкbbюшзccыыыыыыыыhhhhhhhhhhhhhhhhhhhhoooжииииииииииc'дcдcдcдc'",
+      "text": "ccлллbbbкbшpccыыыыыыыhhhhhhhhhhhhhhhhhhhhoooжииииииииииc'дcдcдcдc'",
       "start": 6.52,
       "end": 7.56
      },
      {
-      "text": "дbк",
+      "text": "cк",
       "start": 7.6,
       "end": 7.64
      },
      {
-      "text": "cc''''''''",
-      "start": 7.8,
+      "text": "cкc'''''''''",
+      "start": 7.6,
       "end": 7.84
      },
      {
-      "text": "кктттgттgттgчююtюttюttюgggggggggg",
+      "text": "кииииииcк",
       "start": 7.88,
-      "end": 9.32
+      "end": 7.96
+     },
+     {
+      "text": "ттgттgттgтчююtюttюttюggggggggggаааpcp'''''''oъgogogog",
+      "start": 8.76,
+      "end": 9.84
      }
     ]
    },
    {
-    "text": "hhhhhhhhhhxxxxxxxxxxгггщггщггщsttttъtttt oiiiiiiiii ppддддддддддb     l pccc''''''   '''''t ддддддддддрhhhhhhhhhhь щщvvvvvvvv",
+    "text": "hhhhhhhhhhxxxxxxxxxxгггщгщггщгссtttttttt oiiiiiiiii ppддддддддддb     l pccc''''''   дллл' дддoдooииия cкдcдcдcдc''   чддддддддддрhhhhhhhhhhь щvvvvvvvvvъъvгж",
     "start": 10.8,
-    "end": 16.48,
+    "end": 16.68,
     "words": [
      {
-      "text": "hhhhhhhhhhxxxxxxxxxxгггщггщггщsttttъtttt",
+      "text": "hhhhhhhhhhxxxxxxxxxxгггщгщггщгссtttttttt",
       "start": 10.8,
       "end": 11.16
      },
@@ -939,26 +934,36 @@
       "end": 13.64
      },
      {
-      "text": "'''''t",
+      "text": "дллл'",
       "start": 13.6,
-      "end": 13.68
+      "end": 13.64
      },
      {
-      "text": "ддддддддддрhhhhhhhhhhь",
-      "start": 15.44,
+      "text": "дддoдooииия",
+      "start": 14.84,
+      "end": 14.92
+     },
+     {
+      "text": "cкдcдcдcдc''",
+      "start": 15.04,
+      "end": 15.24
+     },
+     {
+      "text": "чддддддддддрhhhhhhhhhhь",
+      "start": 15.4,
       "end": 15.8
      },
      {
-      "text": "щщvvvvvvvv",
+      "text": "щvvvvvvvvvъъvгж",
       "start": 16.4,
-      "end": 16.44
+      "end": 16.6
      }
     ]
    },
    {
-    "text": "xxыыыыыыыыrщ      к  кьp ыkщыщщыщщыshhhhhhhhhhsoooooэнэнэыыыыыыыыыыsssttttttttttoдoдoдoдoдr       з  ыssщsщsщsщэщэщэщэщэщp ш  шк  шк     ыb    ыыc' ыыыыыыыыыыhhщыыыыыыыыыый         з ",
+    "text": "xxыыыыыыыыrщ     к  к ьp сыщщыщщыщщыshhhhhhhhhhsoooooэнэнэыыыыыыыыыыsssttttttttttoдoдoдoдoдr        з ыssщsщsщsщэщэщэщэщэщp ш  шк  шк     ыb    ыc' ыыыыыыыыыыщsttttttюttt",
     "start": 17.0,
-    "end": 24.6,
+    "end": 24.8,
     "words": [
      {
       "text": "xxыыыыыыыыrщ",
@@ -971,13 +976,18 @@
       "end": 17.36
      },
      {
-      "text": "кьp",
+      "text": "к",
       "start": 17.32,
+      "end": 17.36
+     },
+     {
+      "text": "ьp",
+      "start": 17.4,
       "end": 17.68
      },
      {
-      "text": "ыkщыщщыщщыshhhhhhhhhhsoooooэнэнэыыыыыыыыыыsssttttttttttoдoдoдoдoдr",
-      "start": 19.04,
+      "text": "сыщщыщщыщщыshhhhhhhhhhsoooooэнэнэыыыыыыыыыыsssttttttttttoдoдoдoдoдr",
+      "start": 18.6,
       "end": 21.76
      },
      {
@@ -1011,19 +1021,14 @@
       "end": 23.48
      },
      {
-      "text": "ыыc'",
+      "text": "ыc'",
       "start": 23.48,
       "end": 23.52
      },
      {
-      "text": "ыыыыыыыыыыhhщыыыыыыыыыый",
+      "text": "ыыыыыыыыыыщsttttttюttt",
       "start": 23.56,
-      "end": 23.88
-     },
-     {
-      "text": "з",
-      "start": 23.88,
-      "end": 23.92
+      "end": 24.72
      }
     ]
    }

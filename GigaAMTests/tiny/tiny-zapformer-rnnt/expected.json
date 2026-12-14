@@ -2136,7 +2136,7 @@
    {
     "text": "нvруink!ру0леруptкупенойГinkннойГinkansверinkнной",
     "start": 0.4,
-    "end": 5.52,
+    "end": 5.72,
     "words": [
      {
       "text": "нvруink!ру0леруptкупенойГinkннойГinkansверinkнной",
@@ -2148,7 +2148,7 @@
    {
     "text": "про проли какХactactвитьвитьвитьнcessionкокококо s sзузу",
     "start": 5.72,
-    "end": 9.8,
+    "end": 10.0,
     "words": [
      {
       "text": "про",
@@ -2178,9 +2178,9 @@
     ]
    },
    {
-    "text": "ion се coion сеion се се се се ТоakeнойеХ ЭтоГ ре",
+    "text": "ion се coion сеion се се се се ТоakeнойеХ ЭтоГ реong",
     "start": 10.8,
-    "end": 16.48,
+    "end": 16.68,
     "words": [
      {
       "text": "ion",
@@ -2233,16 +2233,16 @@
       "end": 12.6
      },
      {
-      "text": "ре",
+      "text": "реong",
       "start": 12.56,
-      "end": 12.6
+      "end": 16.48
      }
     ]
    },
    {
     "text": "нion coionRionionear",
     "start": 17.0,
-    "end": 24.6,
+    "end": 24.8,
     "words": [
      {
       "text": "нion",
@@ -2259,9 +2259,9 @@
   ],
   "raw": [
    {
-    "text": "ateкойделбужешьst timeassationationationation want these these theseверверверверверверверлсяllбуamделizstiziz plstizstiziz pl",
+    "text": "ateкойделбужешьst timeass закstwstwiz app челове жмуsoageackiz these these theseверверверверверверверлсяmmentww moream yeariz",
     "start": 0.4,
-    "end": 5.52,
+    "end": 5.72,
     "words": [
      {
       "text": "ateкойделбужешьst",
@@ -2269,19 +2269,29 @@
       "end": 1.08
      },
      {
-      "text": "timeassationationationation",
+      "text": "timeass",
       "start": 1.04,
-      "end": 1.56
+      "end": 1.08
      },
      {
-      "text": "want",
+      "text": "закstwstwiz",
       "start": 1.52,
       "end": 1.56
      },
      {
-      "text": "these",
-      "start": 3.28,
-      "end": 3.32
+      "text": "app",
+      "start": 1.52,
+      "end": 1.56
+     },
+     {
+      "text": "челове",
+      "start": 1.52,
+      "end": 1.56
+     },
+     {
+      "text": "жмуsoageackiz",
+      "start": 1.52,
+      "end": 3.0
      },
      {
       "text": "these",
@@ -2289,26 +2299,31 @@
       "end": 3.32
      },
      {
-      "text": "theseверверверверверверверлсяllбуamделizstiziz",
+      "text": "these",
       "start": 3.28,
-      "end": 5.24
+      "end": 3.32
      },
      {
-      "text": "plstizstiziz",
-      "start": 5.2,
-      "end": 5.24
+      "text": "theseверверверверверверверлсяmmentww",
+      "start": 3.28,
+      "end": 3.56
      },
      {
-      "text": "pl",
-      "start": 5.2,
-      "end": 5.24
+      "text": "moream",
+      "start": 3.52,
+      "end": 3.56
+     },
+     {
+      "text": "yeariz",
+      "start": 3.52,
+      "end": 4.44
      }
     ]
    },
    {
     "text": "iz",
     "start": 5.72,
-    "end": 9.8,
+    "end": 10.0,
     "words": [
      {
       "text": "iz",
@@ -2318,9 +2333,9 @@
     ]
    },
    {
-    "text": "ело хотloняintthелоая хотloityняютaryaryate записьemhingate заceелопопо шloпопо",
+    "text": "ело хотloняintthелоая хотloityняютaryaryate записьemhingate заceелопопо шloпопо manq",
     "start": 10.8,
-    "end": 16.48,
+    "end": 16.68,
     "words": [
      {
       "text": "ело",
@@ -2351,13 +2366,18 @@
       "text": "шloпопо",
       "start": 16.4,
       "end": 16.44
+     },
+     {
+      "text": "manq",
+      "start": 16.48,
+      "end": 16.52
      }
     ]
    },
    {
     "text": "ело хотloildlointело хотloildityсиныеаяняu записьыization more moreamongongкongongкiz",
     "start": 17.0,
-    "end": 24.6,
+    "end": 24.8,
     "words": [
      {
       "text": "ело",
