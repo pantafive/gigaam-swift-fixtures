@@ -3179,9 +3179,9 @@
  "long_form": {
   "formatted": [
    {
-    "text": "    М   JJPJ PхлJRJRхщJлхлJщ  ЧauPцЧ   г P S П d",
+    "text": "    М   JJPJ PхлJRJRхщJлхлJщ  ЧauPцЧ   г P S П ",
     "start": 0.4,
-    "end": 5.72,
+    "end": 5.52,
     "words": [
      {
       "text": "М",
@@ -3222,18 +3222,13 @@
       "text": "П",
       "start": 4.92,
       "end": 4.96
-     },
-     {
-      "text": "d",
-      "start": 5.68,
-      "end": 5.72
      }
     ]
    },
    {
-    "text": "Н' PJRJлJлJСJцuRJц    ПS P  ddP RхлuлJцJRJл RSП     X    '",
+    "text": "Н' PJRJлJлJСJцuRJц    ПS P  ddP RхлuлJцJRJл RSП     X    ",
     "start": 5.72,
-    "end": 10.0,
+    "end": 9.8,
     "words": [
      {
       "text": "Н'",
@@ -3274,18 +3269,13 @@
       "text": "X",
       "start": 9.4,
       "end": 9.44
-     },
-     {
-      "text": "'",
-      "start": 9.96,
-      "end": 10.0
      }
     ]
    },
    {
-    "text": "s R   SSn ФхRJRJлхRuPJлJлJл 'Ф     RJцJлJлJлJлхлхлJлJлJлu Ф P A P ц P P'd",
+    "text": "s R   SSn ФхRJRJлхRuPJлJлJл 'Ф     RJцJлJлJлJлхлхлJлJлJлu Ф P A P ц P PЛ",
     "start": 10.8,
-    "end": 16.68,
+    "end": 16.48,
     "words": [
      {
       "text": "s",
@@ -3348,16 +3338,16 @@
       "end": 16.32
      },
      {
-      "text": "P'd",
+      "text": "PЛ",
       "start": 16.36,
-      "end": 16.68
+      "end": 16.44
      }
     ]
    },
    {
-    "text": "sx  SSzJRJлJлJСJPJлJлAySЧФ JJJP  цхлJRJлJлJлJлuлФ Ф  Ч   uлuP л  щШ  d цхлJлхRхRхлuRJл P Пd",
+    "text": "sx  SSzJRJлJлJСJPJлJлAySЧФ JJJP  цхлJRJлJлJлJлuлФ Ф  Ч   uлuP л  щШ  d цхлJлхRхRхлuRJл",
     "start": 17.0,
-    "end": 24.8,
+    "end": 24.6,
     "words": [
      {
       "text": "sx",
@@ -3413,25 +3403,15 @@
       "text": "цхлJлхRхRхлuRJл",
       "start": 24.0,
       "end": 24.6
-     },
-     {
-      "text": "P",
-      "start": 24.64,
-      "end": 24.68
-     },
-     {
-      "text": "Пd",
-      "start": 24.72,
-      "end": 24.8
      }
     ]
    }
   ],
   "raw": [
    {
-    "text": " d  z d z d m zz w  лuлuлллuллw   wз          хт   ",
+    "text": " d  z d z d m zz w  лuлuлллuллw   wз          хт  ",
     "start": 0.4,
-    "end": 5.72,
+    "end": 5.52,
     "words": [
      {
       "text": "d",
@@ -3491,9 +3471,9 @@
     ]
    },
    {
-    "text": " ллuлuлuлgлwлwы   md   d лwллgллuл zг у   ",
+    "text": " ллuлuлuлgлwлwы   md   d лwллgллuл zг у ",
     "start": 5.72,
-    "end": 10.0,
+    "end": 9.8,
     "words": [
      {
       "text": "ллuлuлuлgлwлwы",
@@ -3530,7 +3510,7 @@
    {
     "text": "ых    wллwлwлwлwлuлgлw mхm хz     wлgлgлgлuлuлuлuлuлuлuл zzzхymw dоzэwжwknkж e ",
     "start": 10.8,
-    "end": 16.68,
+    "end": 16.48,
     "words": [
      {
       "text": "ых",
@@ -3575,9 +3555,9 @@
     ]
    },
    {
-    "text": "mz э m г y лwлuлuлuлwлuлuk х ж zоmzj ж wлuллuлuлgлuлuш mооmdв m mzzjwжwлkлбmcоо  ч ллuлwлwллuлwлu г ч",
+    "text": "mz э m г y лwлuлuлuлwлuлuk х ж zоmzj ж wлuллuлuлgлuлuш mооmdв m mzzjwжwлkлбmcоо  ч ллuлwлwллuлwлu",
     "start": 17.0,
-    "end": 24.8,
+    "end": 24.6,
     "words": [
      {
       "text": "mz",
@@ -3658,16 +3638,6 @@
       "text": "ллuлwлwллuлwлu",
       "start": 23.96,
       "end": 24.6
-     },
-     {
-      "text": "г",
-      "start": 24.68,
-      "end": 24.72
-     },
-     {
-      "text": "ч",
-      "start": 24.76,
-      "end": 24.8
      }
     ]
    }
