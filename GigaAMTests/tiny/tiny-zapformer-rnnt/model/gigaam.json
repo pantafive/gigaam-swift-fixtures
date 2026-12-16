@@ -10,7 +10,9 @@
     "n_fft": 320,
     "mel_scale": "htk",
     "mel_norm": null,
-    "center": false
+    "center": false,
+    "lowfreq": 0,
+    "highfreq": 8000
   },
   "encoder": {
     "type": "ZapformerEncoder",
@@ -50,7 +52,8 @@
         32,
         0
       ]
-    ]
+    ],
+    "flash_attn": false
   },
   "heads": [
     {

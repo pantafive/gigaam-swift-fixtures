@@ -25,7 +25,8 @@
     "pos_emb_max_len": 5000,
     "n_heads": 2,
     "conv_kernel_size": 5,
-    "conv_norm_type": "layer_norm"
+    "conv_norm_type": "layer_norm",
+    "flash_attn": false
   },
   "heads": [
     {
